@@ -1,0 +1,419 @@
+{
+  "0": {
+    "src": "./art/places/0.jpg",
+    "credit": "Ku423winz1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple_after_renovation.jpg",
+    "caption": "Kalighat Kali Temple after renovation"
+  },
+  "1": {
+    "src": "./art/places/1.jpg",
+    "credit": "Rangan Datta Wiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiriteshwari_2.jpg",
+    "caption": "Kiriteshwari 2"
+  },
+  "2": {
+    "src": "./art/places/2-temple.jpg",
+    "caption": "Bahula Temple, Ketugram — one of two proposed Bahula shrines",
+    "credit": "Romam1988",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shri_Bahula_Shaktipeeth_Temple%2C_Ketugram.jpg"
+  },
+  "6": {
+    "src": "./art/places/6.jpg",
+    "credit": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bakreswar_Temples_and_Hot_spring_12.jpg",
+    "caption": "Bakreswar Temples and Hot spring 12"
+  },
+  "7": {
+    "src": "./art/places/7.jpg",
+    "credit": "Indraprakashinfo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Slider-134.jpg",
+    "caption": "Slider-134"
+  },
+  "9": {
+    "src": "./art/places/9.jpg",
+    "credit": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kankalitala_Temple_complex,_Birbhum,_West_Bengal_05.jpg",
+    "caption": "Kankalitala Temple complex, Birbhum, West Bengal 05"
+  },
+  "10": {
+    "src": "./art/places/10.jpg",
+    "credit": "Arnab Dutta",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bargabhima_Temple_Arnab_Dutta.jpg",
+    "caption": "Bargabhima Temple Arnab Dutta"
+  },
+  "14": {
+    "src": "./art/places/14.jpg",
+    "credit": "Oliver walsher",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nartiang_Durga_temple.jpg",
+    "caption": "Nartiang Durga temple"
+  },
+  "15": {
+    "src": "./art/places/15.jpg",
+    "credit": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripura_Sundari_Temple,_Udaipur.jpg",
+    "caption": "Tripura Sundari Temple, Udaipur"
+  },
+  "16": {
+    "src": "./art/places/16.jpg",
+    "credit": "Shivam Setu",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patan_Devi.jpg",
+    "caption": "Patan Devi"
+  },
+  "17": {
+    "src": "./art/places/17.jpg",
+    "credit": "Pinakpani",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baidyanath_temple_and_temple_complex,_Deoghar_04.jpg",
+    "caption": "Baidyanath temple and temple complex, Deoghar 04"
+  },
+  "18": {
+    "src": "./art/places/18.jpg",
+    "credit": "Odisha1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Biraja_Temple,_Jajpur,_Odisha,_India,_13th_century.jpg",
+    "caption": "Biraja Temple, Jajpur, Odisha, India, 13th century"
+  },
+  "19": {
+    "src": "./art/places/19.jpg",
+    "credit": "आशीष भटनागर",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Alop_Shankari_Devi_Mandir,_Prayagraj.jpg",
+    "caption": "Alop Shankari Devi Mandir, Prayagraj"
+  },
+  "20": {
+    "src": "./art/places/20.jpg",
+    "credit": "Kailash PL",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%95%E0%AE%BE%E0%AE%9A%E0%AE%BF_%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AE%BE%E0%AE%B2%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D.jpg",
+    "caption": "காசி விசாலாட்சி கோயில்"
+  },
+  "31": {
+    "src": "./art/places/31.jpg",
+    "credit": "Gktambe at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Cave_Temple_of_Lord_Amarnath.jpg",
+    "caption": "Cave Temple of Lord Amarnath"
+  },
+  "35": {
+    "src": "./art/places/35.jpg",
+    "credit": "Ssriram mt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SUCHINDAM_(3).jpg",
+    "caption": "SUCHINDAM (3)"
+  },
+  "37": {
+    "src": "./art/places/37.jpg",
+    "credit": "Mhtoori",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hinglaj_Mata.jpg",
+    "caption": "Hinglaj Mata"
+  },
+  "40": {
+    "src": "./art/places/40.jpg",
+    "credit": "Beylarbey",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandranath_Temple.jpg",
+    "caption": "Chandranath Temple"
+  },
+  "41": {
+    "src": "./art/places/41.jpg",
+    "credit": "নিওফাইট",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%80_%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0,_%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0,_%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A6%97%E0%A6%B0,_%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE,_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A5%A4.jpg",
+    "caption": "যশোরেশ্বরী কালী মন্দির, ঈশ্বরীপুর, শ্যামনগর, সাতক্ষীরা, বাংলাদেশ।"
+  },
+  "42": {
+    "src": "./art/places/42.jpg",
+    "credit": "Sabbir Sohan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vabanipur_Temple_-_panoramio_(9).jpg",
+    "caption": "Vabanipur Temple - panoramio (9)"
+  },
+  "44": {
+    "src": "./art/places/44.jpg",
+    "credit": "Rajesh Dhungana",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Guhyeshwari_Temple_Pashupatinath_Kathmandu_Nepal_Rajesh_Dhungana_(3).jpg",
+    "caption": "Guhyeshwari Temple Pashupatinath Kathmandu Nepal Rajesh Dhungana (3)"
+  },
+  "45": {
+    "src": "./art/places/45.jpg",
+    "credit": "Ironicfreak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Muktinath_Temple.jpg",
+    "caption": "The Muktinath Temple"
+  },
+  "47": {
+    "src": "./art/places/47.jpg",
+    "credit": "Jean-Marie Hullot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yaks-Kailash-Manasarovar.jpg",
+    "caption": "Yaks-Kailash-Manasarovar"
+  },
+  "48": {
+    "src": "./art/places/48.jpg",
+    "credit": "Wikinamaste",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MAIN_NAGAPOOSHANI_TEMPLE.jpg",
+    "caption": "MAIN NAGAPOOSHANI TEMPLE"
+  },
+  "29": {
+    "src": "./art/places/29.jpg",
+    "credit": "Shivamsetu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Devi_Talab_Mandir,_Jalandhar,_Punjab,_19_September_2017_(cropped).jpg",
+    "caption": "Devi Talab Mandir, Jalandhar, Punjab, 19 September 2017 (cropped)"
+  },
+  "13": {
+    "src": "./art/kamakhya.jpg",
+    "credit": "Deeporaj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamakhya_Temple,_Nilachal_Hills,_Guwahati.JPG",
+    "caption": "Kamakhya Temple, Nilachal Hill"
+  },
+  "5": {
+    "src": "./art/places/5.jpg",
+    "credit": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fullara_Temple.jpg",
+    "caption": "Fullara Temple, Labhpur"
+  },
+  "8": {
+    "src": "./art/places/8.jpg",
+    "credit": "Pinakpani",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nalateswari_Temple_at_Nalhati,_Birbhum_08.jpg",
+    "caption": "Nalateswari Temple, Nalhati"
+  },
+  "21": {
+    "src": "./art/places/21-temple.jpg",
+    "caption": "Katyayani Temple, Vrindavan — one proposed identification",
+    "credit": "Aliva Sahoo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Katyayani_Shakti_Peeth_Mandir_%2858687%29.jpg"
+  },
+  "22": {
+    "src": "./art/places/22-verified.jpg",
+    "caption": "Sharada Temple, Maihar — one proposed Ramgiri identification; Chitrakoot is another",
+    "credit": "RishiAgrahari95",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maa_Sharda_Temple%2C_Maihar.jpg"
+  },
+  "23": {
+    "src": "./art/places/23-kalika.jpg",
+    "caption": "Garh Kalika Temple, Ujjain — one proposed Bhairava Parvat identification",
+    "credit": "Sunil Ujjain",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:GARH_KALIKA_OVERVIEW.jpg"
+  },
+  "24": {
+    "src": "./art/places/24-temple.jpg",
+    "caption": "Narmada Temple and river source, Amarkantak — one proposed Shondesh identification",
+    "credit": "Sonu monu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Amarkantak_narmada_river_temple.jpg"
+  },
+  "25": {
+    "src": "./art/places/25-illustration.jpg",
+    "caption": "Kali, fierce form of the Goddess",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "26": {
+    "src": "./art/places/26-illustration.jpg",
+    "caption": "Five-faced Gayatri seated on a lotus",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "28": {
+    "src": "./art/places/28-temple.jpg",
+    "caption": "Devi Koop at Bhadrakali Temple, Kurukshetra",
+    "credit": "आशीष भटनागर",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Devi_koop_Bhadrakali_Mandir%2C_Kurukshetra.jpg"
+  },
+  "32": {
+    "src": "./art/places/32-illustration.jpg",
+    "caption": "Chandrabhaga beside an imagined sacred confluence",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "33": {
+    "src": "./art/places/33-illustration.jpg",
+    "caption": "Bhramari surrounded by bees",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "34": {
+    "src": "./art/places/34-temple.jpg",
+    "caption": "Bhramaramba Temple, Srisailam — one proposed Shri Parvat identification",
+    "credit": "Adityamadhav83",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_West_Gopuram_and_Bhramaramba_Devi_temple_view_in_Srisailam.jpg"
+  },
+  "36": {
+    "src": "./art/places/36-temple.jpg",
+    "caption": "Bhagavathy Amman Temple, Kanyakumari",
+    "credit": "Sujithshivam511",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanyakumari_Bhagavathy_Amman.jpg"
+  },
+  "38": {
+    "src": "./art/places/38-verified.jpg",
+    "caption": "Mahalakshmi Temple, Kolhapur — one proposed Karavira identification; Sindh is another",
+    "credit": "Rsmn",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mahalakshmi_temple,_Kolhapur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahalakshmi_temple%2C_Kolhapur.jpg"
+  },
+  "39": {
+    "src": "./art/places/39-verified.jpg",
+    "caption": "Goddess Ugratara at Sugandha Shakti Peetha, Shikarpur",
+    "credit": "অভিজিৎ দাস",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Goddess_Ugratara.jpg"
+  },
+  "43": {
+    "src": "./art/places/43-illustration.jpg",
+    "caption": "Mahalakshmi seated on a pink lotus",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "46": {
+    "src": "./art/places/46-verified.jpg",
+    "caption": "Ugratara Temple, Mahishi, Bihar — one proposed Mithila identification; Janakpur is another",
+    "credit": "Varunesh Chandra",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ugratara_Shakti_Peeth_%28Temple%29_in_Mahishi%2C_Near_Saharsa_Town.jpg"
+  },
+  "30": {
+    "src": "./art/places/30.jpg",
+    "caption": "Jwalamukhi Temple, Himachal Pradesh",
+    "credit": "Ms Sarah Welch",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:0051223_Jwalamukhi_temple,_Jvala_ji_Himachal_Pradesh_210.jpg"
+  },
+  "3": {
+    "src": "./art/places/3.jpg",
+    "caption": "Mangalchandi Temple, Ujani",
+    "credit": "Abhijit Banerjee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangalchandi_Temple,_Ujani_(1).jpg"
+  },
+  "4": {
+    "src": "./art/places/4.jpg",
+    "caption": "Ma Jogadya at the Jogadya Temple",
+    "credit": "Jaden7667",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ma_Jogadya.jpg"
+  },
+  "11": {
+    "src": "./art/places/11-temple.jpg",
+    "caption": "Bhramari Temple near Siliguri — one proposed Tristrota shrine",
+    "credit": "SayandeepDutta",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maa_Bhramari_Temple.jpg"
+  },
+  "12": {
+    "src": "./art/places/12-illustration.jpg",
+    "caption": "Kumari, youthful form of the Goddess",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "27": {
+    "src": "./art/places/27-illustration.jpg",
+    "caption": "Ambika riding a lion",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "49": {
+    "src": "./art/places/49-illustration.jpg",
+    "caption": "Jayadurga riding a lion",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  },
+  "50": {
+    "src": "./art/places/50-illustration.jpg",
+    "caption": "Boar-headed Varahi holding divine weapons",
+    "credit": "",
+    "license": "",
+    "licenseUrl": "",
+    "source": "",
+    "illustration": true
+  }
+}

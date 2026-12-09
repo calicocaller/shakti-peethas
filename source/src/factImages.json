@@ -1,0 +1,74 @@
+{
+  "3:At a meeting of rivers": {
+    "src": "./art/facts/3.jpg",
+    "caption": "The Ajay River seen from Mangalchandi Temple, Ujani",
+    "credit": "Abhijit Banerjee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Ajay_River_from_Mangalchandi_Temple%2C_Ujani_%281%29.jpg"
+  },
+  "6:The hot springs": {
+    "src": "./art/facts/6.jpg",
+    "caption": "A hot spring at Bakreshwar",
+    "credit": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bakreswar_Temples_and_Hot_spring_05.jpg"
+  },
+  "18:The Goddess rides a chariot": {
+    "src": "./art/facts/18.jpg",
+    "caption": "Biraja’s chariot festival in Jajpur, 2023",
+    "credit": "Parsuram Sahoo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ratha_Jatra_of_Maa_Biraja%2C_Jajpur_in_2023_04.jpg"
+  },
+  "26:The sacred town of Pushkar": {
+    "src": "./art/facts/26.jpg",
+    "caption": "Pushkar’s sacred lake",
+    "credit": "Sreesarkar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pushkar_lake_holy_site.jpg"
+  },
+  "27:An ancient historical landscape": {
+    "src": "./art/facts/27.jpg",
+    "caption": "Bairat’s Buddhist remains and Ashokan inscription site",
+    "credit": "Raonaresh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bairat_temple_and_rock.jpg"
+  },
+  "29:A festival of classical music": {
+    "src": "./art/facts/29.jpg",
+    "caption": "Sanhita Nandi performing at the Harballabh music festival",
+    "credit": "Tinkubasu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hariballav.jpg"
+  },
+  "33:The sacred Godavari": {
+    "src": "./art/facts/33.jpg",
+    "caption": "Devotees by the Godavari at Ramkund, Nashik",
+    "credit": "Prabirghose",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumbhmela_Nashik_-_devotees.JPG"
+  },
+  "37:A stop at mud volcanoes": {
+    "src": "./art/facts/37.jpg",
+    "caption": "Pilgrims approaching Chandragup on the way to Hinglaj",
+    "credit": "Banksboomer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Devotees_going_to_Baba_Chandragup_volcano_on_their_way_to_Hinglaj_Mata.jpg"
+  },
+  "45:108 streams of water": {
+    "src": "./art/facts/45.jpg",
+    "caption": "Some of Muktinath’s 108 water spouts",
+    "credit": "Faj2323",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:160323-045_Waterspouts%2C_Muktinath.jpg"
+  }
+}
