@@ -40,3 +40,6 @@
 
 /* Supporting photographs sit beside the facts they illustrate. */
 .fact-photo{margin:14px 0 4px;max-width:470px}.fact-photo img{display:block;width:100%;max-height:280px;object-fit:cover;border:1px solid #b3916555}.fact-photo figcaption{margin-top:6px;color:#dcc29c;font:italic 16px/1.35 'Cormorant Garamond',serif}.fact-photo figcaption small{display:block;color:#bda88e;font:11px/1.5 'DM Sans',sans-serif;margin-top:3px}.fact-photo figcaption a{font:inherit;color:#ddbd8b}
+
+/* The first two chapters borrow the warm, colored-pencil manuscript of the supplied illustrations. */
+.pencil-copy{background-color:#f7e6c7;background-image:repeating-linear-gradient(7deg,transparent 0 4px,#b8764d0c 5px 6px),repeating-linear-gradient(95deg,transparent 0 9px,#af895c09 10px 11px);color:#4c3028}.pencil-copy:before{border:1px solid #a76452;border-radius:10px 3px 8px 4px}.pencil-copy h1,.pencil-copy h2{color:#783e39}.pencil-copy>span,.pencil-copy .flourish,.pencil-copy>div{color:#a45440}
